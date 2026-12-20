@@ -47,4 +47,4 @@ cp photo-cleaner/photo-cleaner.sh "Photo Cleaner.app/Contents/Resources/"
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Zecer
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) © 2026 Zecer
