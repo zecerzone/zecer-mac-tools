@@ -1,6 +1,6 @@
 # Zecer Mac tools
 
-Three small apps for macOS that I use to prepare photos and videos before posting them. Each one is an AppleScript app with its code in plain sight, so you can read exactly what it does before you open it.
+Handy macOS tools for social media – for easily downloading videos from X, or protecting your privacy by stripping metadata from photos and videos before posting. Each one is an AppleScript app with its code in plain sight, so you can read exactly what it does before you open it.
 
 | Tool | What it does | Needs |
 | --- | --- | --- |
